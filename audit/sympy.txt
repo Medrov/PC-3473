@@ -1,0 +1,39 @@
+SymPy 1.14.0
+OK corner 1 left determinant
+OK corner 1 right determinant
+OK corner 2 left determinant
+OK corner 2 right determinant
+OK corner 3 left determinant
+OK corner 3 right determinant
+OK L degree at most 2, row 0
+OK L leading coefficient, row 0
+OK L degree at most 2, row 1
+OK L leading coefficient, row 1
+OK L degree at most 2, row 2
+OK L leading coefficient, row 2
+OK R degree at most 2, row 0
+OK R leading coefficient, row 0
+OK R degree at most 2, row 1
+OK R leading coefficient, row 1
+OK R degree at most 2, row 2
+OK R leading coefficient, row 2
+OK L 02 linear coefficient
+OK L 20 linear coefficient
+OK R 02 linear coefficient
+OK R 20 linear coefficient
+OK D lower row
+OK D lower column
+OK L finite samples for 2 E1
+OK L finite samples for E2
+OK L finite samples for E3
+OK L finite samples for E4
+OK L 02 skew at arbitrary k
+OK L 01 interpolation
+OK L 12 interpolation
+OK denominator derivative at 0
+OK denominator derivative at -a*u - b*v + 1
+OK denominator derivative at -a*u - b*v + d + 1
+OK L upper diagonal
+OK R lower diagonal
+OK D upper diagonal
+37 polynomial identities passed. The PDE reduction and sign inferences are outside this computation.

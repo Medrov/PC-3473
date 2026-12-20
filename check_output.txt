@@ -1,0 +1,24 @@
+Lean (version 4.35.0, aarch64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+bubblewrap 0.11.0
+real-bwrap-probe-ok
+4a0b4acf65e13854b5c99a167749d295f849c958
+56a005855ea17e0b0958f73ec801ae140b0a1679
+b3624bd34e2378ce39474d9c269e514a5dcdcd552c11d241002257e1a421abff  tests/verifier/lean/Challenge.lean
+06e9c37f2838ec327770f79ef4ef93c0aa53474517b8ff096d9afce9fa6515dc  tests/verifier/check.py
+9adc3ff12bc99eb161cd0ea97d6b99346fbb27b0e408d52a9edc50857500bece  /data/submission/Solution.lean
+1fb77fe49a4d19c2e6c18188fcd9015963c399df35800f12de4159e0507b96e9  tests/run_check.py
+
+Dependency warmup only (new virtual machine)
+lake build --no-build Mathlib
+All targets up-to-date (9046 jobs).
+lake env lean Warmup.lean (import Mathlib)
+PC_SUBMISSION=/data/submission PC_VERIFIER_LOGS=/tmp/pc-results python3 -I -B tests/run_check.py
+Fresh check with the supplied 420 s limit
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['no_balanced_capped_moduli']; time all:389s"}
+{"reward": 1.0, "valid": 1, "milestone": "L4", "score": 1.0}
+
+real	6m29.134s
+user	0m3.322s
+sys	0m0.499s
+{"reward": 1.0, "valid": 1, "milestone": "L4", "score": 1.0}

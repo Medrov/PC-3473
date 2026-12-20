@@ -1,0 +1,10 @@
+2b0b2342ef422823e95de982a82c1a4950c0619fa6c534b117fcfa31d6609c09  Strengthening.lean
+lean -j 3 -o Strengthening.olean Strengthening.lean
+'Cert.officialGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cert.left_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cert.exclude_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cert.no_balance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+leanchecker --verbose Strengthening
+replaying Strengthening
+exit code 0

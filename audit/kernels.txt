@@ -1,0 +1,17 @@
+9adc3ff12bc99eb161cd0ea97d6b99346fbb27b0e408d52a9edc50857500bece Solution.lean
+6ecd1169fcf88879e844ca861b9571665bb3a72c08bf287c552298212ae71c35 Solution.ndjson
+leanchecker --silent --from-export Solution.ndjson
+exit code 0
+leanchecker-paranoid --silent --from-export Solution.ndjson
+exit code 0
+lean4lean --import Solution.ndjson
+checked 13541 declarations
+exit code 0
+nanoda_bin nanoda.json
+exit code 0
+con-leche Solution.ndjson
+con-leche: accepted 13544 declarations (--verified)
+exit code 0
+con-ron Solution.ndjson
+con-ron: accepted 13544 declarations (--verified)
+exit code 0
